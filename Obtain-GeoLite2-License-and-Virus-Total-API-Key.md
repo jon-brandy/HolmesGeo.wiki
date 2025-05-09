@@ -1,4 +1,4 @@
-## Obtain GeoLite2 License:
+## Obtain GeoLite2 License
 
 1. **Visit MaxMind's Website** <br> Go to the [MaxMind GeoLite2 page](https://dev.maxmind.com/geoip/geolite2-free-geolocation-data/) to start.
 
@@ -24,7 +24,7 @@
 
    <img src="https://github.com/user-attachments/assets/df01ec7d-dd08-45cc-b322-c8ba0c1be6dd" width="600">
 
-## Obtain VirusTotal API Key:
+## Obtain VirusTotal API Key
 
 1. **Sign-In to Virus Total Website** <br> Go to the [Virus Total Website](https://www.virustotal.com/gui/sign-in) and choose sign-in.
 
